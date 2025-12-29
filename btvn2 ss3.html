@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Đặt Mua Tài Liệu Lập Trình</title>
+</head>
+<body>
+
+    <h1>Form Đặt Mua Tài Liệu Lập Trình</h1>
+
+    <form>
+        <!-- Chọn tài liệu -->
+        <p>
+            <label for="document">Chọn tài liệu:</label>
+            <select id="document" name="document">
+                <option value="htmlcss">Tài liệu môn HTML&CSS</option>
+                <option value="javascript">Tài liệu môn Javascript</option>
+            </select>
+        </p>
+
+        <!-- Số lượng -->
+        <p>
+            <label for="quantity">Số lượng:</label>
+            <input type="number" id="quantity" name="quantity" value="1">
+        </p>
+
+        <!-- Ghi chú -->
+        <p>
+            <label for="note">Ghi chú:</label><br>
+            <textarea id="note" name="note" rows="4" cols="40"></textarea>
+        </p>
+
+        <!-- Địa chỉ giao hàng -->
+        <p>
+            <label for="address">Địa chỉ giao hàng:</label><br>
+            <textarea id="address" name="address" rows="4" cols="40"></textarea>
+        </p>
+
+        <!-- Nút đặt mua -->
+        <p>
+            <button type="submit">Đặt mua</button>
+        </p>
+    </form>
+
+</body>
+</html>
